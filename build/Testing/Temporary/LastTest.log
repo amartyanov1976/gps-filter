@@ -1,0 +1,89 @@
+Start testing: Jan 28 19:29 +05
+----------------------------------------------------------
+1/1 Testing: gps_filter_tests
+1/1 Test: gps_filter_tests
+Command: "/home/amartyanov/git/build/gps_filter_tests"
+Directory: /home/amartyanov/git/build
+"gps_filter_tests" start time: Jan 28 19:29 +05
+Output:
+----------------------------------------------------------
+[==========] Running 17 tests from 7 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from GpsPointTest
+[ RUN      ] GpsPointTest.DefaultConstructor
+[       OK ] GpsPointTest.DefaultConstructor (0 ms)
+[ RUN      ] GpsPointTest.ParameterizedConstructor
+[       OK ] GpsPointTest.ParameterizedConstructor (0 ms)
+[ RUN      ] GpsPointTest.DistanceCalculation
+[       OK ] GpsPointTest.DistanceCalculation (0 ms)
+[ RUN      ] GpsPointTest.ValidityCheck
+[       OK ] GpsPointTest.ValidityCheck (0 ms)
+[----------] 4 tests from GpsPointTest (0 ms total)
+
+[----------] 2 tests from SatelliteFilterTest
+[ RUN      ] SatelliteFilterTest.BasicFunctionality
+[       OK ] SatelliteFilterTest.BasicFunctionality (0 ms)
+[ RUN      ] SatelliteFilterTest.DisabledFilter
+[       OK ] SatelliteFilterTest.DisabledFilter (0 ms)
+[----------] 2 tests from SatelliteFilterTest (0 ms total)
+
+[----------] 1 test from SpeedFilterTest
+[ RUN      ] SpeedFilterTest.BasicFunctionality
+[       OK ] SpeedFilterTest.BasicFunctionality (0 ms)
+[----------] 1 test from SpeedFilterTest (0 ms total)
+
+[----------] 2 tests from JumpFilterTest
+[ RUN      ] JumpFilterTest.NormalMovement
+[       OK ] JumpFilterTest.NormalMovement (0 ms)
+[ RUN      ] JumpFilterTest.InvalidJump
+[       OK ] JumpFilterTest.InvalidJump (0 ms)
+[----------] 2 tests from JumpFilterTest (0 ms total)
+
+[----------] 2 tests from StopFilterTest
+[ RUN      ] StopFilterTest.VehicleStopped
+[       OK ] StopFilterTest.VehicleStopped (0 ms)
+[ RUN      ] StopFilterTest.VehicleMoving
+[       OK ] StopFilterTest.VehicleMoving (0 ms)
+[----------] 2 tests from StopFilterTest (0 ms total)
+
+[----------] 1 test from SmoothingFilterTest
+[ RUN      ] SmoothingFilterTest.BasicSmoothing
+[       OK ] SmoothingFilterTest.BasicSmoothing (0 ms)
+[----------] 1 test from SmoothingFilterTest (0 ms total)
+
+[----------] 5 tests from FilterChainTest
+[ RUN      ] FilterChainTest.BasicChain
+[       OK ] FilterChainTest.BasicChain (0 ms)
+[ RUN      ] FilterChainTest.StopFilterInChain
+/home/amartyanov/git/tests/test_filter_chain.cpp:50: Failure
+Expected equality of these values:
+  history.back().speed
+    Which is: 10
+  0.0
+    Which is: 0
+
+[  FAILED  ] FilterChainTest.StopFilterInChain (0 ms)
+[ RUN      ] FilterChainTest.OrderMatters
+[       OK ] FilterChainTest.OrderMatters (0 ms)
+[ RUN      ] FilterChainTest.HistoryManagement
+[       OK ] FilterChainTest.HistoryManagement (0 ms)
+[ RUN      ] FilterChainTest.DisabledFilters
+[       OK ] FilterChainTest.DisabledFilters (0 ms)
+[----------] 5 tests from FilterChainTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 17 tests from 7 test suites ran. (0 ms total)
+[  PASSED  ] 16 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] FilterChainTest.StopFilterInChain
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"gps_filter_tests" end time: Jan 28 19:29 +05
+"gps_filter_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jan 28 19:29 +05

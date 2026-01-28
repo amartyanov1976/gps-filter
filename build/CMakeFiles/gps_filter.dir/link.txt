@@ -1,0 +1,2 @@
+/usr/bin/ar qc libgps_filter.a CMakeFiles/gps_filter.dir/src/filter_chain.cpp.o CMakeFiles/gps_filter.dir/src/history_buffer.cpp.o CMakeFiles/gps_filter.dir/src/filters/satellite_filter.cpp.o CMakeFiles/gps_filter.dir/src/filters/speed_filter.cpp.o CMakeFiles/gps_filter.dir/src/filters/jump_filter.cpp.o CMakeFiles/gps_filter.dir/src/filters/stop_filter.cpp.o CMakeFiles/gps_filter.dir/src/filters/smoothing_filter.cpp.o
+/usr/bin/ranlib libgps_filter.a

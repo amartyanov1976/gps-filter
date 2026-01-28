@@ -1,0 +1,6 @@
+/home/amartyanov/git/build/CMakeFiles/gps_filter.dir
+/home/amartyanov/git/build/CMakeFiles/gps_filter_example.dir
+/home/amartyanov/git/build/CMakeFiles/gps_filter_tests.dir
+/home/amartyanov/git/build/CMakeFiles/test.dir
+/home/amartyanov/git/build/CMakeFiles/edit_cache.dir
+/home/amartyanov/git/build/CMakeFiles/rebuild_cache.dir
